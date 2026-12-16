@@ -66,8 +66,8 @@
 ## 📈 GitHub 成长记录
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fartmonarch&show_icons=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fartmonarch&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-roan-five.vercel.app/api?username=fartmonarch&show_icons=true&hide_border=true&include_all_commits=true&title_color=BC52EE&icon_color=E25822" />
+  <img height="165" src="https://github-readme-stats-roan-five.vercel.app/api/top-langs/?username=fartmonarch&layout=compact&hide_border=true&title_color=BC52EE" />
 </p>
 
 ---

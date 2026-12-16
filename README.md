@@ -75,3 +75,18 @@
 <div align="center">
 持续学习，持续做项目，持续记录。
 </div>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/fartmonarch/fartmonarch/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/fartmonarch/fartmonarch/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/fartmonarch/fartmonarch/output/github-contribution-grid-snake.svg"
+  />
+</picture>

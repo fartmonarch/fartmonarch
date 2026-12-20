@@ -1,0 +1,30 @@
+name: Latest blog post workflow
+
+on:
+  # 每天 UTC 00:00（北京时间 08:00）自动检查更新一次
+  schedule:
+    - cron: "0 0 * * *"
+  # 支持在 Actions 页面手动触发
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update this repo's README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Pull in fartmonarch.xyz posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://www.fartmonarch.xyz/rss.xml"
+          max_post_count: 3
+          comment_tag_name: "BLOG-POST-LIST"
+          tag_post_pre_newline: "true"
+          template: "- [$title]($url) `$date`$newline"
+          date_format: "UTC:yyyy-mm-dd"
+          commit_message: "chore: update latest blog posts in README"

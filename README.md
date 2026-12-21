@@ -59,9 +59,9 @@
 ## 📝 最近在写
 
 <!-- BLOG-POST-LIST:START -->
+- [以前配 Nginx 折腾半天 HTTPS，现在 Caddy 3 行搞定了](https://fartmonarch.xyz/blog/caddy-vs-nginx-https-three-lines.md/) `2026-12-20`
+- [给云服务器项目配上 GitHub Actions CI/CD：git push 自动上线实操与踩坑记录](https://fartmonarch.xyz/blog/github-actions-ci-cd-cloud-server-git-push-deploy.md/) `2026-12-20`
 - [从零配好 SSH 远程连接腾讯云轻量服务器](https://fartmonarch.xyz/blog/tencent-lighthouse-ssh-passwordless/) `2026-12-19`
-- [AgentCraft-Java后端到PythonAI服务的链路](https://fartmonarch.xyz/blog/agentcraft_backend_link_pythonai/) `2026-11-19`
-- [AgentCraft-前端到后端的链路](https://fartmonarch.xyz/blog/agentcraft-frontend-link-backend/) `2026-11-18`
 
 <!-- BLOG-POST-LIST:END -->
 
